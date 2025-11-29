@@ -1,0 +1,432 @@
+<html lang='en'>
+  <head>
+    <meta charset='UTF-8' />
+    <title>Invoice</title>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@1,100..900&display=swap');
+    </style>
+  </head>
+  <body
+    style='
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      margin: 0;
+      padding: 0;
+      background: black;
+    '
+  >
+    <div
+      style='
+        max-width: 800px;
+        margin: 20px auto;
+        background: white;
+        padding: 30px;
+        border-radius: 8px;
+      '
+    >
+      <!-- Header -->
+      <div
+        style='
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          margin-bottom: 30px;
+        '
+      >
+        <div style='font-size: 24px; font-weight: bold'>
+          <svg
+            width='136'
+            height='42'
+            viewBox='0 0 136 42'
+            fill='none'
+            xmlns='http://www.w3.org/2000/svg'
+            xmlns:xlink='http://www.w3.org/1999/xlink'
+          >
+            <rect width='136' height='42' fill='url(#pattern0_12891_72641)' />
+            <defs>
+              <pattern
+                id='pattern0_12891_72641'
+                patternContentUnits='objectBoundingBox'
+                width='1'
+                height='1'
+              >
+                <use
+                  xlink:href='#image0_12891_72641'
+                  transform='matrix(0.00263158 0 0 0.00842105 -0.00732623 -0.00526316)'
+                />
+              </pattern>
+              <image
+                id='image0_12891_72641'
+                width='380'
+                height='120'
+                preserveAspectRatio='none'
+                xlink:href='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAXwAAAB4CAYAAADxAUloAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAEY1JREFUeNrsnW2MXFUZx58urQUkYQiQiEaZYjEQEKYoKWJip+hEBWO3+BIx0c5G8IuB7oKQiB92+wFMANMthA8CulOM8EGlW0yRZMWdGiMCws6KCtFKBz6ICSBjwlupsJ6HeW47TGd373PuOfeeO/P/JU+KcXbm3P8953+ee+55WbGwsEAAAAD6nyFIAAAAMHwAAAAwfAAAADB8AAAAMHwAAAAwfAAAADB8AAAAMHwAAACxWRnnQ5VKBUoFyszMDEQAALgz/JzwHhNnmjjbxOkm1pg41cSJEkebOM7EKhMHTbxi4g0TL0k8Z+IZE/tMPGniKRNvoooAAGD42cPmfZGJsokLTZwnZh4H/twJ8t+nLPIZ7hSeMPEHE3UTv5VOAgAAYPgpwJn6pSa+ZGKDZO2+4E5hvcSYiQNi/L80cZ88FQAAQG7Iw0vbo0xcbGKXiedN3GHis57Nvher5XfvkHLsknIdhWoEAIDhJ+O9Jq408XcTe0wMU/whG9+skvLskfJdKeUFAAAYvoJjTFxtYr+JW02cFriGp0k5ubzXSPkBAACGvwQrTHzDxD9N/NDEyTnTkst7i5T/m3I9AAAAw+/iHGrPhrmbFp81kxe4/Dvles5BFQMAwPDb8Nz5G0z8ycQFfaYtX8/jcn3vQVUDAAyy4Z9h4mET11M4L2Nds1Kuj6/zTF
+          Q3AMAgGv7XTDxG7cVSg8B5cr2XocoBAAbF8HnOO
+          r/YvJfaK2UHCZ62eY9cP+buAwD62vDZ8HiV6jUDrjlf/
+          32EefsAgD41fN635jcmNkHyd/iiiYfo8H4+AADQF4bP89
+          N547ELIPe74D16Zil/6w0AADD8nhRM8IbtJUjdk3PlyQeZ
+          PgAg14Z/rIkHxdTA4vDirF+LXgAAkDvD51koPBNnPSSOx
+          XrRC7N3AAC5M/ybqf1iEsSH9boFMgAAfOHjABReVDUGaa0
+          YNfGoZPu5YADOOy6bKFL7uMyiRDd1+XeviaZEP1KS6z+
+          3Q5teNEy0TDwrWtT7XIsC9X5PGekwLzo0XBdCe6a1a8Pn
+          7RJ+DN9OxF0m5kw8nQOzX6yi9yIvRsiNmM862LSEofXqF
+          LqvlU1ut4npHNdFGy0W6wgaosnenGpS6NKiYKFDq6tet
+          PKc4fMGYT8jvHxMCuvHK3J5Gmvoh6iz2c/G/OyEiW0BX0v
+          VxBalsS1llFUJbtQ1Ezty0uFFxraV3M6uK0mMiiZseD
+          tzkP2XpV5UHWrLMSX1IlUNXI7hj9Pg7I3jm3WiJ0jH6
+          PdLAyx7+P6CmFz0G8WAjX68o5wlz79VlWRhvyMz9WH0sxJ
+          Vj3Uv+o1yGhflyvB5HOtaeIdTriWsX/DdoNM2YW7gcwF25
+          lGnNxFzqMIlRbkHc2mZXozypGrCHZ3LlG/9XRg+n+z0I+rf
+          LY6zgvW8g3Bylo/scpc0sGJGvz8hBlcKQItUjCYG0fDg9gz
+          LEj3hZNXxRB3vcMiGz8f5Yb69H84XfYE7U5nz2aAsDC6r4
+          Yxyxua2GKOiS5qdYdTxTQSUkGwP0fD5wO4b4CNeuZFwMLq
+          r7GmOwhpDL0h2PZ6BFrMBZPXLdYbDKf1WqB3fLtf3KKnhf
+          8fEB+AlXnm/6AySGdxUwOWbSLF8oWvRnen6fAIqBd7xDbs
+          uXxLD5wNMroOXpMJ1NHgHxgyawaVRzrxo0cmUJ9MP3ey9l
+          DPJPPwRwta+aXGy6H0bpMjU4Hj+ePdqySK5Gyaqym+M5UA
+          LpklHri1wqUen6TO1gM2+3uMJpeS4vOuyMnx+MrgKfpIqr
+          PftJt6GFLEbSVKDY3PnBUJ7afnFMWUTG+QxPElD57HbeYf
+          mFpXNhdl3atGIoX+nJqEQDRUlMftmlxatFHSI6vNIFob/O
+          RNr4SmpslZ0fwBSxG7UtrDZaldA1iW2SePcmmAoYkoMtRG
+          AFmxmk9ReKazZCiAq/yQdXmE6bpn9jzjsAJOsu6hLvahZ6
+          sC/u0U6dZsOpyrJwKTtxduO4V8BT8mEyyGB10bNDXOjGEw
+          9we835Ds2JjBtV3Pjk2SzEybWSCeWZN+XaHuJNaJLMyOzH
+          7XMslsd9zNJWZqi5Tqy309oPMkTpI3hn2TiEnhKJnzBxIm
+          QYUmGLRv1pDTEusOy1OU7bTKy6CkhCVWym27YkHInNfrFn
+          p7iauLS7ItkN/21Lh1VzaEGbPyb5fq0+nLnbT1H38bwuaB
+          YVZsNq0R/sDg2jYEbns8tvcfIbux1IsHwg60xTCd8MombM
+          Y/J77RSMPsoM9Y+6dSWKaOLzs/m+8tkOVxoY/hfhqdkylc
+          gwZIZrdYgXRvLUo3bxvRtF2VttTS4zZTetr3RE1DD8z0pW
+          hik7f2yeZqyMX2reqE1fJ4LvgG+kikbCHPyXTWCsZTMPom
+          J2HRi0Q6d2sx+JIN71ux4omhJB1DLuF6krYWN6dt0YmrD5
+          0Kthq9kymoKbxl4HrN7btSTGZSzZmFo4xZaaLL7RkZmH9E
+          Sb/ExlKQ1xmZGWjRIP6yozvK1hg+jCYONkKDnEIbGYLI0u
+          DHSzVTRGrj2Za/Ny0Mfpt/IuF5krUWNdLN3ipVKRTVBQWv
+          4n4SvBAHuw5FZnGaq2ljGBmfT4cRt2CXlk84E+X1BmzUaQ
+          2TDrWdcXm2Hs8mX4fMMkXUEQoBPFsPQml2jblK64/aLUVe
+          aS9yGvUXZ8ezo43qh7fxCOIIzWujmo+6rDP8sap9bC7KHO
+          98zIYNVlhOSwe3w0LDLiu+cpOyHckKpF9MUzpnDmnpRqFQ
+          qse+5xvDPhq8EBe6HnclNB1Rurcksd53aDbt2ol4cYndA5
+          W4pn0Jjz5zUGP7p8JWgwP04/Ngel0ZAWVxE3eG15l2LLOv
+          GdGBl3+vjOjWGX4S3BAXuh75R1wMsvyazPLePDc5H+4g7s
+          ylaAxAS0z7agMbwPwhvCYpTIYFah70Bll8zQ2a5Tv54xXf
+          NIyEKOhFoKZ7AYl+rxvBPgbcExfsggbphh/iCsqn47HIZa
+          8nT76JeBF43KpVKrKcZjeGfAG8JigIk6ItMTlOuksM60ej
+          zepH3Jz9tfY3V2WsM/2h4S1DgfgAAVGhOvDoGcgXFsZAAB
+          MRCBr+5ArLr0GT4WHQVFjiTAADgzfDfhFxBcRASgAQUIQE
+          Mfyleh1xB8RokeIem4rOlQK+hHPNzy80mqcPwD/HsANWLO
+          HVDbfhvwFuCAvdDb/ghzmzKamZNCfXiEMcHeg2x68bMzEy
+          suqEx/JfhLUHRggTqTC7E09pcZnHzOddCw3JPM01P9yBNs
+          y+59gKN4f8b3hIUuB/90bA1xttI+P+HrgXqhV2ZYt93jeE
+          /B28JCtyPeJledyMKbVhHs5/5chl8U5HtFZS/ncf7Xvd0H
+          9JAs7WzF8NvEgiJ/ZAg9w2bO6Bihia3Ncf3fN6xFpsCujZ
+          tZxx7pbDG8P8BXwkK3I/DaHacHA+o3JqyxN3RUaNFmfI7t
+          NNwrEWVwpm5tFX5JBq7Y9OstP0LfCUocD8Ow1vJbo/52aI
+          07loA2b3GbHcqtJhSfC/r5uLo0okU9Yi7l3/0ubhGzh3wS
+          Mb1go1+VFP3Z2ZmYr+01Rj+36i9+AorbrOHF109BRkO0ZT
+          GHXdWw3YxxixnOm1Xfj7u/ugt+azm0HM2uqTnuSb9+6qPj
+          Fa0GFWUYSdlu8neuDK7V53UpV1p2yAQAnMmDkCGd6E6B1S
+          ZBfswe+3BLU1PWkTZeTlDPUZJN5yyw6MWU5Tdi/1hZXbfI
+          uVBNkPKAv0evhIEuA9HUlNm7NrG5Yqqxe9qTUvbQTC7KJv
+          FWEXSvcvQXltTaYrFjJKBksXv1jTDOTaGXycQArOQoCeTF
+          pl2NfBGrTWsCO0QS0HqVZqmX5COpuDxumw6zOGUTd9GB5v
+          rUhv+LIYSMucAOt4lzUCb2U5ROjN3hi07atuXiDWLepK26
+          dsMbdnU/TrpX9JXLU3YJgmYJf0MoQmLuq42/Fco3NNhBoW
+          9ch9Ab8Ys/mbCc+Metfx+W4NLkg1zGec8d4JRRltN4Xo6/
+          1b7kn7YcwdYtvz+lk12b2P4zC/gKZkC/ZdmmuyGQLhx7ye
+          3QzxFadDbLf62RcmnCHJnMWn5txNi/GVPJjdscV+TdH5Ny
+          w6j1NEBukoIClInZi2/c4QsZ5ittPgb7plvJxzAkQUHRf8
+          8UkxoHk3FI+yINNSiRUPkIZ4t1J6eV0twreMJO48RcrO6f
+          ZuYa9Hib6Phhrp8Tz3h/bfVpGX55NYNd34byG619YSUfQf
+          pJwh01q+t8sRXSHAN07YC2Bj+iyb2UL734cgre0T/PFJNa
+          IATigyNG+Nmycxss9CyZGHcuPeK2bWWMceydBZJhwBqSRr
+          1IlrYZpOdejSlXKxHnMVP5Q6DTaLJGLnb2sU2GYg6re096
+          kUzRqKzyYFnNijheoeVln93Fww/E+6EBKrGMULJZltEqx5
+          Hu4ZJuht00WG56+R+tWdDTDPpzJNiDz16bflQcjj8USO3q
+          6JddIC9EphuHTTbG8ct90ZKuFjQ1vAfNLHPxFr4SmrsE92
+          BziyI3E6xK3vupDbnSAsivzN6GuRnq4OGmGdS009LBydmz
+          wxZ/t1bJm6Fn6QK6/02ZLAyupEclLPhqlH3gRadeuRZb5d
+          m72SXg6EEf8uZwgvwk1R4gbLdCgCm75d6iuaTB9NPy4xDN
+          /2mS7NPavg8F/wmeEkq3ESYe+/C6DYH2LgnMzCdWsBGV0+
+          5bA3XpupQh3WuyzWU8O95eua/4CVeeV50BsmZ9tGIEjyqc
+          wc0ltHvs6GsIXezgVwwkVFHFJl+rd91SGr4r5u4Hj7ile+
+          JzsDdY/I6aVRZZbjTgZht1OlspmxPtGuKwW3LWIuRjLVoS
+          N30psOQg++428Sj8BEvPGbip5DBC9ukcaWZ1UXDFaENLUU
+          dkKvFXhqTHZPfrgf2FJhmQtAU7b0/fbow/AUT36b2KlDgj
+          v+JrpiZ47+hrSHLzahiUhOj30hhb3xX6zD+6ZR0nwxQh5Y
+          kBJEWvky43qFDKonHSkffwwcK30wY3nHJTRT+gTO+p851m
+          4TP794mUab2qkj+t5TAMLgx76bsT9ayNX6O6DDtSI9Cwro
+          yLZrk5SClVocWpa66kcTko3rRTPuCViwsLCz7oUqlEue7+
+          OjDP5Kb8zEHHW4Q66l9ytiSzMzMZFrQmHUjr0SrJTmOp8V
+          XkEarLOfp8HGL/UhRYoP878X0aEo8K//W+1CLsmhxKi2+2
+          tq7Dtr279LwmTNMPG7iWHi2Na+Z+JiJp33ccADA4DLk+Pv
+          YpC6HrIm4Iq7ZAwBAlobP3EthvojJA6zbPZABAJAXw2e+a
+          +J+yKviftENAAByZfi8udplJh6BxLF4RPR6C1IAAPJm+Ay
+          /fPy8iT9D5iV50sTFohcAAOTS8JmXTXyG2tPVwJGwLp828
+          R9IAQDIu+EzvLUvL87B8M674e0oLiJsMQ0A6CPDjzJ9zmT
+          xIrfNr8TskdkDAPrO8JlXTVxK7QOABxmeerlZ9AAAgL40f
+          IZnoVxt4usDaHivynWPEWbjAAAGwPAjeHHW+SaeGBCdn5D
+          rvRdVDgAwaIbPPGXiEyZupPZWwP0IX9cPTFwo1wsAAANp+
+          AzvBvl9Ex+n/jtE5THJ6nnL6AOoagCAQTf8iHnJ9r9F7TN
+          c88zzch0XUP9ukwsAgOEngk92+omJD5u41sSLOdPyRSn3W
+          rkOnFQFAIDhLwMf2H0LtQ8UuMrEM4Fr+IyUsyjlxhYJAAA
+          YvhKexnibiY+YuITax4KFcm7uQSnPJVK+2wjz6gEAgbMyB
+          2XkOesPSJxE7UVLXzXxKWofq5gW/IL5dyZ+buI+yt+QEwA
+          Ahp8r2GTvlDiO2ts1lKn9wvc8E6scZ/E8f/5hap9F+ZCJV
+          1BlAAAw/PRh890tQZLtn2Xio9R+cVo08SETJ8qTwWpqH0T
+          Nw1j8QvW/1J4uyZ3ISyaeo/ZBw/uovWXxXynGIeIAAADDT
+          x825zkJAAAAXaxYWFiACgAAMAAMQQIAAIDhAwAAgOEDAAC
+          A4QMAAIDhAwAAgOEDAACA4QMAAHDB/wUYAJpPxD4KehdhA
+          AAAAElFTkSuQmCC'
+              />
+            </defs>
+          </svg>
+        </div>
+        <div
+          style='font-size: 30px; font-weight: 600; color: #444444'
+        >Invoice</div>
+      </div>
+
+      <!-- Billed Info -->
+      <div
+        style='
+          display: flex;
+          justify-content: space-between;
+          margin-bottom: 20px;
+        '
+      >
+        <div style='width: 200px;'>
+          <div
+            style='line-height: 22px; font-weight: 500;color: #475569; '
+          >Billed From</div>
+          <div style='line-height: 16px;'>
+            <span style='line-height: 20px; color: #0F172A; font-weight: 600;'>
+              {{facility.name}}
+            </span><br />
+            <span
+              style=' line-height:20px; color: #475569; font-weight: 400;'
+            >{{facility.address}}</span><br />
+            <span
+              style='color: #475569; font-weight: 400;'
+            >{{facility.phoneNumber}}</span>
+          </div>
+        </div>
+        <div style='width: 150px'>
+          <div
+            style='line-height: 22px; font-weight: 500;color: #475569;'
+          >Billed To</div>
+          <div>
+            <span
+              style='line-height: 20px; color: #0F172A; font-weight: 600;'
+            >{{tenant.name}} </span><br />
+            <span
+              style=' line-height:20px; color: #475569; font-weight: 400;'
+            >{{tenant.address}}</span><br />
+            <span style='color: #475569; font-weight: 400;'>
+              {{tenant.phoneNumber}}</span>
+
+          </div>
+        </div>
+        <div style='text-align: right; width: 200px; text-align: end;'>
+          <div
+            style='font-weight: 600; color: #0F172A; font-size: 14px; line-height: 16px;'
+          >#{{referenceNumber}}</div>
+          <div style='color: #475569; line-height: 20px;'>Invoice of (USD)</div>
+          <div
+            style='color: #136DA2; font-size: 20px; font-weight: 700; line-height: 28px; font-size: 22px;'
+          >
+            {{total}}
+          </div>
+        </div>
+      </div>
+
+      <!-- Subject & Dates -->
+      <div
+        style='
+          display: flex;
+          justify-content: space-between;
+          border-top: 1px solid #ddd;
+          border-bottom: 1px solid #ddd;
+          padding: 10px 0;
+          margin-bottom: 10px;
+        '
+      >
+        <div style='width: 200px;'><span
+            style='line-height: 14px;'
+          >Subject</span><br /><span
+            style='line-height: 28px; color: #0F172A; font-weight: 600;'
+          >Rental</span></div>
+        <div style='width: 150px;'><span>Invoice date</span><br /><span
+            style='line-height: 28px;color: #0F172A; font-weight: 600;'
+          >{{date}}</span></div>
+        <div style='width: 200px; text-align: right;'><span>Due date</span><br
+          /><span
+            style='line-height: 28px;color: #0F172A; font-weight: 600;'
+          >{{dueDate}}</span></div>
+      </div>
+
+      <!-- Table -->
+      <table style='width: 100%; border-spacing: 0 8px; margin-bottom: 20px'>
+        <thead>
+          <tr>
+            <td
+              colspan='6'
+              style='border-top: 1px solid #F1F5F9; padding: 0;'
+            ></td>
+          </tr>
+          <tr style=' text-align: left; color: #475569;font-weight: 500;'>
+            <th style='padding: 8px'>Item Detail</th>
+            <th style='padding: 8px'>Qty</th>
+            <th style='padding: 8px'>Rate</th>
+            <th style='padding: 8px'>Discount</th>
+            <th style='padding: 8px'>Tax</th>
+            <th style='padding: 8px'>Total</th>
+          </tr>
+          <tr>
+            <td
+              colspan='6'
+              style='border-top: 1px solid #F1F5F9; padding: 0;'
+            ></td>
+          </tr>
+        </thead>
+        <tbody>
+          {{#each table.Rental}}
+            <tr>
+              <td
+                style='padding:8px 8px 8px 18px;font-weight: 600; color: #0F172A'
+              >Rental</td>
+              <td style='padding: 8px'>{{count}}</td>
+              <td style='padding: 8px'>{{price}}</td>
+              <td style='padding: 8px'>{{discount}}</td>
+              <td style='padding: 8px'>{{tax}}</td>
+              <td style='padding: 8px'>{{total}}</td>
+            </tr>
+          {{/each}}
+          {{#if table.Merchandise.length}}
+            <tr>
+              <td
+                colspan='6'
+                style='color: #0F172A; padding: 8px; font-weight: bold'
+              >
+                Merchandise
+              </td>
+            </tr>
+            {{#each table.Merchandise}}
+              <tr>
+                <td
+                  style='padding:8px 8px 8px 18px;font-weight: 600; color: #0F172A'
+                >{{name}}</td>
+                <td style='padding: 8px'>{{count}}</td>
+                <td style='padding: 8px'>{{price}}</td>
+                <td style='padding: 8px'>{{discount}}</td>
+                <td style='padding: 8px'>{{tax}}</td>
+                <td style='padding: 8px'>{{total}}</td>
+              </tr>
+            {{/each}}
+          {{/if}}
+          {{#if table.Fees.length}}
+            <tr>
+              <td
+                colspan='6'
+                style='padding: 8px;  font-weight: 600; color: #0F172A'
+              >Fees</td>
+            </tr>
+            {{#each table.Fees}}
+              <tr>
+                <td
+                  style='padding:8px 8px 8px 18px;font-weight: 600; color: #0F172A'
+                >{{name}}</td>
+                <td style='padding: 8px'>{{count}}</td>
+                <td style='padding: 8px'>{{price}}</td>
+                <td style='padding: 8px'>{{discount}}</td>
+                <td style='padding: 8px'>{{tax}}</td>
+                <td style='padding: 8px'>{{total}}</td>
+              </tr>
+            {{/each}}
+          {{/if}}
+          {{#if table.Protection.length}}
+            <tr>
+              <td
+                colspan='6'
+                style='padding: 8px; font-weight: 600; color: #0F172A'
+              >
+                Tenant Protection
+              </td>
+            </tr>
+            {{#each table.Protection}}
+              <tr>
+                <td
+                  style='padding:8px 8px 8px 18px;font-weight: 600; color: #0F172A'
+                >{{name}}</td>
+                <td style='padding: 8px'>{{count}}</td>
+                <td style='padding: 8px'>{{price}}</td>
+                <td style='padding: 8px'>{{discount}}</td>
+                <td style='padding: 8px'>{{tax}}</td>
+                <td style='padding: 8px'>{{total}}</td>
+              </tr>
+            {{/each}}
+          {{/if}}
+          <tr>
+            <td
+              colspan='6'
+              style='border-top: 1px solid #F1F5F9; padding: 0;'
+            ></td>
+          </tr>
+          <tr style='border-bottom: 1px solid red'>
+            <td
+              style='padding: 8px; font-weight: 500; color: #0F172A '
+            >Subtotal</td>
+            <td></td>
+            <td style='padding: 8px'>{{table.Subtotal.rate}}</td>
+            <td></td>
+            <td style='padding: 8px'>{{table.Subtotal.tax}}</td>
+            <td style='padding: 8px;'>
+              {{table.Subtotal.total}}
+            </td>
+          </tr>
+          <tr>
+            <td
+              colspan='6'
+              style='border-top: 1px solid #F1F5F9; padding: 0;'
+            ></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- Summary -->
+      <div style='display: flex; justify-content: flex-end'>
+        <table style='width: 300px; border-collapse: collapse'>
+          <tr style='font-weight: bold; font-size: 18px'>
+            <td
+              style='padding: 8px; color: #0F172A; font-weight: 600;'
+            >Total:</td>
+            <td style='padding: 8px; color: #136DA2; font-weight: 700;'>
+              {{table.Subtotal.total}}
+            </td>
+          </tr>
+        </table>
+      </div>
+
+      <!-- Footer -->
+      <div style='margin-top: 40px'>
+        <div>Have questions? Contact us.</div>
+        <div>
+          <a
+            href='https://www.website.com'
+            style='color: #475569;text-decoration: none;line-height: 28px;'
+          >www.website.com</a><br />
+          <a
+            href='mailto:hello@email.com'
+            style='color: #475569;text-decoration: none;'
+          >hello@email.com</a>
+        </div>
+      </div>
+
+      <div style='margin-top: 30px; font-size: 12px; color: #475569'>
+        <strong>Terms & Conditions</strong><br />
+        <span style='line-height: 28px;'>Please pay within 15 days of receiving
+          the invoice.</span>
+      </div>
+    </div>
+  </body>
+</html>
